@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Application/Application.csproj" Id="53cf407d-2708-4fd8-80ac-387015f50c25" />
+    <Project Path="Domain/Domain.csproj" Id="b8102383-1a30-4884-b649-dd524afd6fdb" />
+  </Folder>
+  <Folder Name="/Models/">
+    <Project Path="Models/Models.csproj" Id="4f9d06e9-1cd1-41f8-a6f4-856a53354228" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Htmx_demos/Htmx_demos.csproj" />
+  </Folder>
+</Solution>
